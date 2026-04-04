@@ -1,16 +1,48 @@
-## Hi there 👋
+# // r0itec
 
-<!--
-**r0itec/r0itec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I treat code as a tool to construct systems that solve real constraints.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## /profile
+
+* incoming CS undergrad
+* prefers building over consuming
+* interested in products, infrastructure, and decision systems
+
+---
+
+## /systems
+
+> Disaster Relief Allocator
+> Designing a system to optimize distribution of resources under crisis constraints
+
+> StockMaster
+> Building tools to interpret market data and support decisions
+
+> Weather App
+> Minimal system focused on clarity and function
+
+---
+
+## /stack
+
+ _python
+_javascript
+_c++
+_html/css
+_git
+
+---
+
+## /logs
+
+currently improving:
+
+* depth of thinking
+* execution speed
+* system design
+
+---
+
+end of file
