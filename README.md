@@ -28,9 +28,13 @@ I treat code as a tool to construct systems that solve real constraints.
 ## /stack
 
  _python
+ 
 _javascript
+
 _c++
+
 _html/css
+
 _git
 
 ---
