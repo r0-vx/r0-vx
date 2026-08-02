@@ -5,25 +5,27 @@
   alt="r0-vx"
 />
 
-<br/><br/>
+<br><br>
 
 <a href="https://github.com/r0itec?tab=repositories">
   <img
     src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-111827?style=for-the-badge&logo=github&logoColor=white"
-    alt="Repositories"
+    alt="Explore Repositories"
   />
 </a>
+
 &nbsp;
+
 <a href="https://github.com/r0itec/portfolio_ROHIT">
   <img
     src="https://img.shields.io/badge/ENTER_PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white"
-    alt="Portfolio"
+    alt="Enter Portfolio"
   />
 </a>
 
 </div>
 
-<br/>
+<br>
 
 ---
 
@@ -36,31 +38,48 @@ Computer Engineering undergraduate from Mumbai.
 
 Building at the intersection of software engineering,
 artificial intelligence, product thinking and real-world chaos.
-03 / OPERATOR TOOLCHAIN
+```
+
+---
+
+## `01 / OPERATOR TOOLCHAIN`
+
 <p align="center">
   <img
     src="https://skillicons.dev/icons?i=c,cpp,py,java,js,html,css,react,nodejs,nextjs,tailwind,mysql,git,vscode&perline=9"
-    alt="Technology stack"
+    alt="Technology Stack"
   />
 </p>
 
-04 / DEPLOYED SYSTEMS
+---
+
+## `02 / DEPLOYED SYSTEMS`
+
 <table>
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
-NATYAAI
-Culture translated into computer vision.
+<h3><code>NATYAAI</code></h3>
+
+<strong>Culture translated into computer vision.</strong>
+
+<p>
 A browser-based Bharatanatyam practice system that detects hand landmarks through a webcam and classifies supported mudras in real time.
+</p>
 
-React Vite MediaPipe Supabase
+<p>
+  <code>React</code>
+  <code>Vite</code>
+  <code>MediaPipe</code>
+  <code>Supabase</code>
+</p>
 
-
+<br>
 
 <a href="https://github.com/r0itec/NityaAI">
   <img
     src="https://img.shields.io/badge/ACCESS_REPOSITORY-111827?style=flat-square&logo=github&logoColor=white"
-    alt="NityaAI"
+    alt="Access NityaAI Repository"
   />
 </a>
 
@@ -68,39 +87,57 @@ React Vite MediaPipe Supabase
 
 <td width="50%" valign="top">
 
-STOCKMASTER
-Warehouse operations without spreadsheet warfare.
+<h3><code>STOCKMASTER</code></h3>
+
+<strong>Warehouse operations without spreadsheet warfare.</strong>
+
+<p>
 An inventory management system handling products, warehouses, receipts, deliveries, internal transfers and inventory adjustments.
+</p>
 
-React TypeScript Node.js Tailwind CSS
+<p>
+  <code>React</code>
+  <code>TypeScript</code>
+  <code>Node.js</code>
+  <code>Tailwind CSS</code>
+</p>
 
-
+<br>
 
 <a href="https://github.com/r0itec/StockMasteR--TCRCE">
   <img
     src="https://img.shields.io/badge/ACCESS_REPOSITORY-111827?style=flat-square&logo=github&logoColor=white"
-    alt="StockMasteR"
+    alt="Access StockMasteR Repository"
   />
 </a>
 
 </td>
-</tr>
+  </tr>
 
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
-DISASTER RELIEF ALLOCATOR
-Resources routed when every minute matters.
+<h3><code>DISASTER RELIEF ALLOCATOR</code></h3>
+
+<strong>Resources routed when every minute matters.</strong>
+
+<p>
 A coordination prototype exploring how software can improve relief requests, resource allocation and decision-making during emergencies.
+</p>
 
-Python Flask HTML Data Systems
+<p>
+  <code>Python</code>
+  <code>Flask</code>
+  <code>HTML</code>
+  <code>Data Systems</code>
+</p>
 
-
+<br>
 
 <a href="https://github.com/r0itec/Disaster-Relief-Allocater---ReBulid">
   <img
     src="https://img.shields.io/badge/ACCESS_REPOSITORY-111827?style=flat-square&logo=github&logoColor=white"
-    alt="Disaster Relief Allocator"
+    alt="Access Disaster Relief Allocator Repository"
   />
 </a>
 
@@ -108,8 +145,30 @@ Python Flask HTML Data Systems
 
 <td width="50%" valign="top">
 
-ECOBINNY
-Waste segregation transformed into an intelligent ecosystem.
-A smart-bin concept combining AI-assisted waste classification, hardware integration, recycling rewards and behavioural incentives.
+<h3><code>ECOBINNY</code></h3>
 
-Next.js JavaScript AI IoT
+<strong>Waste segregation transformed into an intelligent ecosystem.</strong>
+
+<p>
+A smart-bin concept combining AI-assisted waste classification, hardware integration, recycling rewards and behavioural incentives.
+</p>
+
+<p>
+  <code>Next.js</code>
+  <code>JavaScript</code>
+  <code>AI</code>
+  <code>IoT</code>
+</p>
+
+<br>
+
+<a href="https://github.com/r0itec/ecobinny_f-1">
+  <img
+    src="https://img.shields.io/badge/ACCESS_REPOSITORY-111827?style=flat-square&logo=github&logoColor=white"
+    alt="Access EcoBinny Repository"
+  />
+</a>
+
+</td>
+  </tr>
+</table>
