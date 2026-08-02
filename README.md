@@ -53,32 +53,14 @@ artificial intelligence, product thinking and real-world chaos.
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=c,cpp,py,java,js,html,css,react,nodejs,nextjs,tailwind,mysql,git,vscode&perline=9"
+    src="https://skillicons.dev/icons?i=c,cpp,py,java,js,html,css,react,nodejs,nextjs,tailwind,mysql,git,vscode&perline=7"
     alt="Technology Stack"
   />
 </p>
 
 ---
 
-## `02 / SYSTEM STATUS`
-
-```text
-FULL-STACK ENGINEERING   ████████░░  80%
-CS FUNDAMENTALS          █████████░  85%
-BACKEND / SYSTEM DESIGN  ███████░░░  70%
-AI / CV / AUTOMATION     ██████░░░░  60%
-REAL-WORLD PROJECTS      █████████░  90%
-```
-
-<div align="center">
-  <sub>
-    <code>LEARNING AGGRESSIVELY // SHIPPING CONSISTENTLY</code>
-  </sub>
-</div>
-
----
-
-## `03 / DEPLOYED SYSTEMS`
+## `02 / SYSTEMS`
 
 <table>
   <tr>
@@ -200,7 +182,7 @@ A smart-bin concept combining AI-assisted waste classification, hardware integra
 
 ---
 
-## `04 / ESTABLISH CONTACT`
+## `04 / CONTACT`
 
 <div align="center">
 
@@ -208,7 +190,7 @@ A smart-bin concept combining AI-assisted waste classification, hardware integra
 
 <br><br>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:rohitmoris854@gmail.com">
   <img
     src="https://img.shields.io/badge/ESTABLISH_CONTACT-111827?style=for-the-badge&logo=gmail&logoColor=white"
     alt="Send Email"
@@ -217,8 +199,5 @@ A smart-bin concept combining AI-assisted waste classification, hardware integra
 
 <br><br>
 
-<sub>
-  <code>CONNECTION ACTIVE // AWAITING NEXT COMMIT_</code>
-</sub>
 
 </div>
