@@ -4,11 +4,6 @@
   src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=64&duration=2000&pause=1000&color=F1F5F9&center=true&vCenter=true&repeat=false&width=900&height=120&lines=r0-vx"
   alt="r0-vx"
 />
-
-<br/>
-
-<code>Computer Engineering · Full-Stack Systems · AI Experiments · Mumbai</code>
-
 <br/><br/>
 
 <a href="https://github.com/r0itec?tab=repositories">
@@ -21,16 +16,15 @@
 
 </div>
 
-<br/>
+03 / OPERATOR TOOLCHAIN
 
----
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=c,cpp,py,java,js,ts,html,css,react,nodejs,nextjs,tailwind,supabase,firebase,mysql,git,github,vscode&perline=9"
+    alt="Technology stack"
+  />
+</p>
 
-## `00 / INITIALIZE`
-
-```console
-r0-vx@system:~$ whoami
-
-Computer Engineering undergraduate from Mumbai.
-
-Building at the intersection of software engineering,
-artificial intelligence, product thinking and real-world chaos.
+<table>
+<tr>
+<td align="center" width="33%">
