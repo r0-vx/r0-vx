@@ -1,3 +1,10 @@
+<!--
+  r0-vx // GitHub Profile
+
+  If you're reading the source,
+  you're exactly the kind of person I'd enjoy building with.
+-->
+
 <div align="center">
 
 <img
@@ -53,7 +60,25 @@ artificial intelligence, product thinking and real-world chaos.
 
 ---
 
-## `02 / DEPLOYED SYSTEMS`
+## `02 / SYSTEM STATUS`
+
+```text
+FULL-STACK ENGINEERING   ████████░░  80%
+CS FUNDAMENTALS          █████████░  85%
+BACKEND / SYSTEM DESIGN  ███████░░░  70%
+AI / CV / AUTOMATION     ██████░░░░  60%
+REAL-WORLD PROJECTS      █████████░  90%
+```
+
+<div align="center">
+  <sub>
+    <code>LEARNING AGGRESSIVELY // SHIPPING CONSISTENTLY</code>
+  </sub>
+</div>
+
+---
+
+## `03 / DEPLOYED SYSTEMS`
 
 <table>
   <tr>
@@ -172,3 +197,28 @@ A smart-bin concept combining AI-assisted waste classification, hardware integra
 </td>
   </tr>
 </table>
+
+---
+
+## `04 / ESTABLISH CONTACT`
+
+<div align="center">
+
+<code>OPEN TO BUILDING USEFUL, AMBITIOUS AND SLIGHTLY UNHINGED THINGS.</code>
+
+<br><br>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+  <img
+    src="https://img.shields.io/badge/ESTABLISH_CONTACT-111827?style=for-the-badge&logo=gmail&logoColor=white"
+    alt="Send Email"
+  />
+</a>
+
+<br><br>
+
+<sub>
+  <code>CONNECTION ACTIVE // AWAITING NEXT COMMIT_</code>
+</sub>
+
+</div>
