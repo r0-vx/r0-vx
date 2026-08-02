@@ -6,7 +6,7 @@
 />
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=2500&pause=1000&color=64748B&center=true&vCenter=true&repeat=false&width=900&height=35&lines=SYSTEMS+FOR+THE+REAL+WORLD"
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=2500&pause=1000&color=64748B&center=true&vCenter=true&repeat=false&width=900&height=35
   alt="Systems for the real world"
 />
 
