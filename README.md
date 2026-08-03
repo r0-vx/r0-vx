@@ -53,7 +53,7 @@ artificial intelligence, product thinking and real-world chaos.
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=c,cpp,py,java,js,html,css,react,nodejs,nextjs,tailwind,mysql,git,vscode&perline=10"
+    src="https://skillicons.dev/icons?i=c,cpp,py,java,js,html,css,react,nodejs,nextjs,tailwind,mysql,git,vscode&perline=14"
     alt="Technology Stack"
   />
 </p>
