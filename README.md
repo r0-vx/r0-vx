@@ -1,11 +1,11 @@
 
 <div align="center">
 
-# Rohit Moris
+# r0vx
 
 `BUILDER / DEVELOPER / PROBLEM SOLVER`
 
-Mumbai, IN　 |　 B.Tech (Computer Engineering)　 |　 Full-Stack · AI/ML · Systems
+Mumbai, IN　 |　 B.Tech (Computer Engineering)　 |　 Full-Stack x AI/ML 
 
 [Portfolio](https://github.com/r0-vx/portfolio_ROHIT) · [GitHub](https://github.com/r0-vx?tab=repositories) · [Contact](mailto:rohitmoris854@gmail.com)
 
